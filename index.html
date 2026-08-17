@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+
+    <meta name="theme-color" content="#080808" />
+
+    <title>The Private Cinema</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ================================
+         CINEMATIC LOADING SCREEN
+    ================================= -->
+
+    <div id="loadingScreen" class="loading-screen">
+      <div class="loading-content">
+        <div class="film-reel">
+          <div class="reel-hole hole-1"></div>
+          <div class="reel-hole hole-2"></div>
+          <div class="reel-hole hole-3"></div>
+          <div class="reel-hole hole-4"></div>
+          <div class="reel-center"></div>
+        </div>
+
+        <p class="loading-small">WELCOME TO</p>
+
+        <h1>THE PRIVATE CINEMA</h1>
+
+        <div class="loading-line"></div>
+
+        <p class="loading-text">A little place for beautiful songs.</p>
+
+        <button id="enterCinema" class="enter-button">
+          <span>ENTER CINEMA</span>
+          <span class="arrow">→</span>
+        </button>
+      </div>
+
+      <div class="loading-grain"></div>
+    </div>
+
+    <!-- ================================
+         CINEMA MAIN AREA
+    ================================= -->
+
+    <main id="cinema" class="cinema hidden">
+      <!-- TOP NAV -->
+
+      <header class="topbar">
+        <div class="cinema-logo">
+          <span class="logo-icon">✦</span>
+          <div>
+            <span class="logo-main">PRIVATE CINEMA</span>
+            <span class="logo-sub">EST. TONIGHT</span>
+          </div>
+        </div>
+
+        <button id="aboutButton" class="about-button">ABOUT</button>
+      </header>
+
+      <!-- HERO -->
+
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">★ TONIGHT'S SCREENING ★</p>
+
+          <h2>
+            Your little<br />
+            <span>cinema.</span>
+          </h2>
+
+          <p class="hero-description">
+            Choose a film, sit back, and let the music tell the story.
+          </p>
+
+          <div class="scroll-indicator">
+            <span>EXPLORE THE COLLECTION</span>
+            <div class="scroll-line"></div>
+          </div>
+        </div>
+
+        <div class="hero-light"></div>
+      </section>
+
+      <!-- FILM COLLECTION -->
+
+      <section class="collection">
+        <div class="section-heading">
+          <div>
+            <p class="section-number">01 / COLLECTION</p>
+
+            <h3>
+              Tonight's
+              <span>films</span>
+            </h3>
+          </div>
+
+          <p class="section-description">
+            Every film has a song.<br />
+            Every song has a memory.
+          </p>
+        </div>
+
+        <div id="movieGrid" class="movie-grid">
+          <!-- MOVIE 1 -->
+
+          <article
+            class="movie-card"
+            data-index="0"
+            data-title="A Moment"
+            data-subtitle="The First Screening"
+            data-video="videos/song1.mp4"
+          >
+            <div class="poster">
+              <img
+                src="posters/poster1.jpg"
+                alt="A Moment"
+                onerror="this.style.display = 'none'"
+              />
+
+              <div class="poster-placeholder">
+                <span>01</span>
+                <strong>A MOMENT</strong>
+              </div>
+
+              <div class="poster-overlay"></div>
+
+              <div class="play-circle">
+                <span>▶</span>
+              </div>
+
+              <div class="poster-info">
+                <span>FILM 01</span>
+                <span>02:--</span>
+              </div>
+            </div>
+
+            <div class="movie-details">
+              <span class="movie-number">01</span>
+              <div>
+                <h4>A Moment</h4>
+                <p>The First Screening</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- MOVIE 2 -->
+
+          <article
+            class="movie-card"
+            data-index="1"
+            data-title="Midnight"
+            data-subtitle="After Dark"
+            data-video="videos/song2.mp4"
+          >
+            <div class="poster">
+              <img
+                src="posters/poster2.jpg"
+                alt="Midnight"
+                onerror="this.style.display = 'none'"
+              />
+
+              <div class="poster-placeholder">
+                <span>02</span>
+                <strong>MIDNIGHT</strong>
+              </div>
+
+              <div class="poster-overlay"></div>
+
+              <div class="play-circle">
+                <span>▶</span>
+              </div>
+
+              <div class="poster-info">
+                <span>FILM 02</span>
+                <span>03:--</span>
+              </div>
+            </div>
+
+            <div class="movie-details">
+              <span class="movie-number">02</span>
+              <div>
+                <h4>Midnight</h4>
+                <p>After Dark</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- MOVIE 3 -->
+
+          <article
+            class="movie-card"
+            data-index="2"
+            data-title="Golden Hour"
+            data-subtitle="One Beautiful Evening"
+            data-video="videos/song3.mp4"
+          >
+            <div class="poster">
+              <img
+                src="posters/poster3.jpg"
+                alt="Golden Hour"
+                onerror="this.style.display = 'none'"
+              />
+
+              <div class="poster-placeholder">
+                <span>03</span>
+                <strong>GOLDEN HOUR</strong>
+              </div>
+
+              <div class="poster-overlay"></div>
+
+              <div class="play-circle">
+                <span>▶</span>
+              </div>
+
+              <div class="poster-info">
+                <span>FILM 03</span>
+                <span>04:--</span>
+              </div>
+            </div>
+
+            <div class="movie-details">
+              <span class="movie-number">03</span>
+              <div>
+                <h4>Golden Hour</h4>
+                <p>One Beautiful Evening</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- MOVIE 4 -->
+
+          <article
+            class="movie-card"
+            data-index="3"
+            data-title="After Rain"
+            data-subtitle="A Quiet Story"
+            data-video="videos/song4.mp4"
+          >
+            <div class="poster">
+              <img
+                src="posters/poster4.jpg"
+                alt="After Rain"
+                onerror="this.style.display = 'none'"
+              />
+
+              <div class="poster-placeholder">
+                <span>04</span>
+                <strong>AFTER RAIN</strong>
+              </div>
+
+              <div class="poster-overlay"></div>
+
+              <div class="play-circle">
+                <span>▶</span>
+              </div>
+
+              <div class="poster-info">
+                <span>FILM 04</span>
+                <span>03:--</span>
+              </div>
+            </div>
+
+            <div class="movie-details">
+              <span class="movie-number">04</span>
+              <div>
+                <h4>After Rain</h4>
+                <p>A Quiet Story</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- MOVIE 5 -->
+
+          <article
+            class="movie-card"
+            data-index="4"
+            data-title="The Memory"
+            data-subtitle="Somewhere Between"
+            data-video="videos/song5.mp4"
+          >
+            <div class="poster">
+              <img
+                src="posters/poster5.jpg"
+                alt="The Memory"
+                onerror="this.style.display = 'none'"
+              />
+
+              <div class="poster-placeholder">
+                <span>05</span>
+                <strong>THE MEMORY</strong>
+              </div>
+
+              <div class="poster-overlay"></div>
+
+              <div class="play-circle">
+                <span>▶</span>
+              </div>
+
+              <div class="poster-info">
+                <span>FILM 05</span>
+                <span>04:--</span>
+              </div>
+            </div>
+
+            <div class="movie-details">
+              <span class="movie-number">05</span>
+              <div>
+                <h4>The Memory</h4>
+                <p>Somewhere Between</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- MOVIE 6 -->
+
+          <article
+            class="movie-card"
+            data-index="5"
+            data-title="One More Song"
+            data-subtitle="Before We Leave"
+            data-video="videos/song6.mp4"
+          >
+            <div class="poster">
+              <img
+                src="posters/poster6.jpg"
+                alt="One More Song"
+                onerror="this.style.display = 'none'"
+              />
+
+              <div class="poster-placeholder">
+                <span>06</span>
+                <strong>ONE MORE SONG</strong>
+              </div>
+
+              <div class="poster-overlay"></div>
+
+              <div class="play-circle">
+                <span>▶</span>
+              </div>
+
+              <div class="poster-info">
+                <span>FILM 06</span>
+                <span>05:--</span>
+              </div>
+            </div>
+
+            <div class="movie-details">
+              <span class="movie-number">06</span>
+              <div>
+                <h4>One More Song</h4>
+                <p>Before We Leave</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+
+      <footer class="footer">
+        <div class="footer-line"></div>
+
+        <div class="footer-content">
+          <span>THE PRIVATE CINEMA</span>
+
+          <span>THANK YOU FOR WATCHING</span>
+
+          <span>✦</span>
+        </div>
+      </footer>
+    </main>
+
+    <!-- ================================
+         VIDEO THEATER
+    ================================= -->
+
+    <div id="theater" class="theater">
+      <div class="theater-background"></div>
+
+      <!-- Curtain effect -->
+
+      <div class="curtain curtain-left"></div>
+      <div class="curtain curtain-right"></div>
+
+      <!-- Projector light -->
+
+      <div class="projector-light"></div>
+
+      <!-- THEATER HEADER -->
+
+      <div class="theater-header">
+        <button id="closeTheater" class="theater-close">
+          <span>×</span>
+          CLOSE
+        </button>
+
+        <div class="now-playing">
+          <span>NOW PLAYING</span>
+
+          <strong id="theaterTitle"> A Moment </strong>
+        </div>
+
+        <div class="film-count">
+          <span id="currentNumber">01</span>
+          /
+          <span>06</span>
+        </div>
+      </div>
+
+      <!-- VIDEO -->
+
+      <div class="video-stage">
+        <div class="screen-frame">
+          <div class="screen">
+            <video id="mainVideo" playsinline preload="metadata">
+              Your browser does not support HTML5 video.
+            </video>
+
+            <!-- Video loading -->
+
+            <div id="videoLoading" class="video-loading">
+              <div class="loading-spinner"></div>
+
+              <span>PREPARING YOUR FILM...</span>
+            </div>
+
+            <!-- Video ended -->
+
+            <div id="videoEnded" class="video-ended">
+              <div class="ended-content">
+                <p>THE END</p>
+
+                <div class="ended-line"></div>
+
+                <h2>
+                  Thank you<br />
+                  for watching.
+                </h2>
+
+                <button id="watchAgain">WATCH AGAIN</button>
+
+                <button id="backToCinema">BACK TO CINEMA</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VIDEO CONTROLS -->
+
+      <div class="video-controls">
+        <button id="previousVideo" class="control-button">‹</button>
+
+        <button id="playPause" class="main-control">▶</button>
+
+        <button id="nextVideo" class="control-button">›</button>
+
+        <div class="time">
+          <span id="currentTime">00:00</span>
+          <span>/</span>
+          <span id="duration">00:00</span>
+        </div>
+
+        <div class="progress-container">
+          <input id="progressBar" type="range" min="0" max="100" value="0" />
+        </div>
+
+        <button id="muteButton" class="control-button">🔊</button>
+
+        <button id="fullscreenButton" class="control-button">⛶</button>
+      </div>
+    </div>
+
+    <!-- ================================
+         ABOUT MODAL
+    ================================= -->
+
+    <div id="aboutModal" class="about-modal">
+      <div class="about-box">
+        <button id="closeAbout" class="about-close">×</button>
+
+        <p class="about-label">A SMALL NOTE</p>
+
+        <h2>
+          Welcome to<br />
+          <span>the cinema.</span>
+        </h2>
+
+        <p>
+          This isn't really a cinema. It's just a little collection of moments,
+          sounds and stories worth watching.
+        </p>
+
+        <div class="about-divider"></div>
+
+        <p class="about-small">
+          Pick a film.<br />
+          Turn the lights down.<br />
+          Enjoy the music.
+        </p>
+      </div>
+    </div>
+
+    <!-- PARTICLES -->
+
+    <div id="particles"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
